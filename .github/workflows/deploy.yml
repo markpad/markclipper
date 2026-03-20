@@ -9,7 +9,7 @@ jobs:
         name: Deploy
         runs-on: ubuntu-latest
         env:
-            PNPM_CONFIG_FROZEN_LOCKFILE: 'false'
+            PNPM_CONFIG_FROZEN_LOCKFILE: "false"
         concurrency:
             group: deploy-cloudflare-main
             cancel-in-progress: true
@@ -32,6 +32,6 @@ jobs:
 
             - name: Publish to Cloudflare Workers
               env:
-                  CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-                  CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-              run: pnpm exec wrangler deploy --account-id "$CF_ACCOUNT_ID"
+                  CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+                  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+              run: pnpm exec wrangler deploy
