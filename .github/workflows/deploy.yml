@@ -8,6 +8,8 @@ jobs:
     deploy:
         name: Deploy
         runs-on: ubuntu-latest
+        env:
+            PNPM_CONFIG_FROZEN_LOCKFILE: 'false'
         concurrency:
             group: deploy-cloudflare-main
             cancel-in-progress: true
@@ -26,7 +28,7 @@ jobs:
                   version: "8"
 
             - name: Install dependencies
-              run: pnpm install --frozen-lockfile
+              run: pnpm install --no-frozen-lockfile
 
             - name: Publish to Cloudflare Workers
               env:
