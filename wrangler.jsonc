@@ -6,10 +6,10 @@
   "kv_namespaces": [
     {
       "binding": "RATE_LIMIT",
-      "id": "42e499a2dbb14757850d2749d8b9fac0",
-    },
+      "id": "42e499a2dbb14757850d2749d8b9fac0"
+    }
   ],
   "vars": {
-    "ENVIRONMENT": "production",
-  },
+    "ENVIRONMENT": "production"
+  }
 }
