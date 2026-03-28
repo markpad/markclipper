@@ -189,7 +189,7 @@ flowchart LR
   D --> E[Turndown<br/>HTML → Markdown]
   B --> F[KV Rate Limit]
   B --> G[Optional GitHub Commit]
-  B --> H[/health]
+  B --> H["/health"]
 ```
 
 ---
